@@ -36,7 +36,7 @@ jobs:
           labels: |
             org.opencontainers.image.description=AI DevTeam: self-hosted team of AI agents (one image, the role is set by ROLE)
             org.opencontainers.image.licenses=AGPL-3.0-only
-      - uses: docker/build-push-action@v6
+      - uses: docker/build-push-action@v7
         with:
           context: ./agent
           push: true
